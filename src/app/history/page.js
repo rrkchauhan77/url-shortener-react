@@ -21,6 +21,7 @@ import Active from "@/app/assets/svg/Active.svg"
 import { QrCode2Outlined } from "@mui/icons-material";
 import Image from "next/image";
 import { tableData } from "@/components/MobileDataTable/Data";
+import UnFoldLess from "@/app/assets/svg/UnFoldLess.svg"
 import classNames from "classnames";
 
 const data = [
@@ -198,6 +199,7 @@ const columns = [
   },
   {
     header: "Date",
+    icon:<UnFoldLess/>,
     accessorKey: "date",
     cell: (props) => {
       return <Box>{props.cell.row.original.date}</Box>;
